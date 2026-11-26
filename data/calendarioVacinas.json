@@ -1,0 +1,322 @@
+[
+  {
+    "id": "bcg",
+    "nome_vacina": "BCG",
+    "idade_meses": 0,
+    "dose": "Dose única",
+    "doencas_previne": "Formas graves de tuberculose (miliar e meníngea)",
+    "doses": "1 dose",
+    "onde_tomar": "Maternidade ou UBS (Unidade Básica de Saúde)",
+    "observacoes": "Aplicada de preferência ainda na maternidade, logo após o nascimento. Normalmente deixa uma pequena cicatriz no braço direito."
+  },
+  {
+    "id": "hepb-nascer",
+    "nome_vacina": "Hepatite B",
+    "idade_meses": 0,
+    "dose": "Dose ao nascer",
+    "doencas_previne": "Hepatite B",
+    "doses": "1 dose ao nascer + 3 doses na Pentavalente",
+    "onde_tomar": "Maternidade ou UBS (Unidade Básica de Saúde)",
+    "observacoes": "Deve ser aplicada nas primeiras 24 horas de vida, de preferência nas primeiras 12 horas."
+  },
+  {
+    "id": "penta-1",
+    "nome_vacina": "Pentavalente (DTP + Hib + Hepatite B)",
+    "idade_meses": 2,
+    "dose": "1ª dose",
+    "doencas_previne": "Difteria, tétano, coqueluche, hepatite B e meningite e outras infecções por Haemophilus influenzae tipo b",
+    "doses": "3 doses (2, 4 e 6 meses)",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": "Pode causar febre baixa e dor no local nas primeiras 48 horas."
+  },
+  {
+    "id": "vip-1",
+    "nome_vacina": "VIP (Poliomielite inativada)",
+    "idade_meses": 2,
+    "dose": "1ª dose",
+    "doencas_previne": "Poliomielite (paralisia infantil)",
+    "doses": "3 doses + 2 reforços",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": "Vacina injetável. Desde 2024 a gotinha (VOP) foi substituída pela VIP em todo o esquema."
+  },
+  {
+    "id": "rota-1",
+    "nome_vacina": "Rotavírus humano (VORH)",
+    "idade_meses": 2,
+    "dose": "1ª dose",
+    "doencas_previne": "Diarreia grave causada por rotavírus",
+    "doses": "2 doses (2 e 4 meses)",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": "Vacina oral (gotinhas). A 1ª dose pode ser aplicada até 3 meses e 15 dias de vida."
+  },
+  {
+    "id": "pneumo-1",
+    "nome_vacina": "Pneumocócica conjugada",
+    "idade_meses": 2,
+    "dose": "1ª dose",
+    "doencas_previne": "Pneumonia, otite, meningite e outras doenças causadas pelo pneumococo",
+    "doses": "2 doses + 1 reforço",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": "O SUS está substituindo a pneumocócica 10-valente pela 20-valente. A UBS aplica a que estiver disponível."
+  },
+  {
+    "id": "menc-1",
+    "nome_vacina": "Meningocócica C (conjugada)",
+    "idade_meses": 3,
+    "dose": "1ª dose",
+    "doencas_previne": "Meningite e infecções graves causadas pelo meningococo C",
+    "doses": "2 doses (3 e 5 meses) + reforço com ACWY",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": ""
+  },
+  {
+    "id": "penta-2",
+    "nome_vacina": "Pentavalente (DTP + Hib + Hepatite B)",
+    "idade_meses": 4,
+    "dose": "2ª dose",
+    "doencas_previne": "Difteria, tétano, coqueluche, hepatite B e meningite e outras infecções por Haemophilus influenzae tipo b",
+    "doses": "3 doses (2, 4 e 6 meses)",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": ""
+  },
+  {
+    "id": "vip-2",
+    "nome_vacina": "VIP (Poliomielite inativada)",
+    "idade_meses": 4,
+    "dose": "2ª dose",
+    "doencas_previne": "Poliomielite (paralisia infantil)",
+    "doses": "3 doses + 2 reforços",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": ""
+  },
+  {
+    "id": "rota-2",
+    "nome_vacina": "Rotavírus humano (VORH)",
+    "idade_meses": 4,
+    "dose": "2ª dose",
+    "doencas_previne": "Diarreia grave causada por rotavírus",
+    "doses": "2 doses (2 e 4 meses)",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": "A 2ª dose pode ser aplicada até 7 meses e 29 dias de vida. Depois disso não é mais aplicada."
+  },
+  {
+    "id": "pneumo-2",
+    "nome_vacina": "Pneumocócica conjugada",
+    "idade_meses": 4,
+    "dose": "2ª dose",
+    "doencas_previne": "Pneumonia, otite, meningite e outras doenças causadas pelo pneumococo",
+    "doses": "2 doses + 1 reforço",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": ""
+  },
+  {
+    "id": "menc-2",
+    "nome_vacina": "Meningocócica C (conjugada)",
+    "idade_meses": 5,
+    "dose": "2ª dose",
+    "doencas_previne": "Meningite e infecções graves causadas pelo meningococo C",
+    "doses": "2 doses (3 e 5 meses) + reforço com ACWY",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": ""
+  },
+  {
+    "id": "penta-3",
+    "nome_vacina": "Pentavalente (DTP + Hib + Hepatite B)",
+    "idade_meses": 6,
+    "dose": "3ª dose",
+    "doencas_previne": "Difteria, tétano, coqueluche, hepatite B e meningite e outras infecções por Haemophilus influenzae tipo b",
+    "doses": "3 doses (2, 4 e 6 meses)",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": ""
+  },
+  {
+    "id": "vip-3",
+    "nome_vacina": "VIP (Poliomielite inativada)",
+    "idade_meses": 6,
+    "dose": "3ª dose",
+    "doencas_previne": "Poliomielite (paralisia infantil)",
+    "doses": "3 doses + 2 reforços",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": ""
+  },
+  {
+    "id": "influenza-1",
+    "nome_vacina": "Influenza (gripe)",
+    "idade_meses": 6,
+    "dose": "1ª dose",
+    "doencas_previne": "Gripe e suas complicações",
+    "doses": "2 doses no 1º ano, depois 1 dose por ano",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": "Na primeira vez são 2 doses com 30 dias de intervalo. Depois, 1 dose por ano na campanha, até 5 anos e 11 meses."
+  },
+  {
+    "id": "covid-1",
+    "nome_vacina": "Covid-19",
+    "idade_meses": 6,
+    "dose": "1ª dose",
+    "doencas_previne": "Formas graves e complicações da Covid-19",
+    "doses": "3 doses (6, 7 e 9 meses)",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": "Esquema da vacina Pfizer pediátrica para menores de 5 anos. Pode variar conforme a vacina disponível na UBS."
+  },
+  {
+    "id": "influenza-2",
+    "nome_vacina": "Influenza (gripe)",
+    "idade_meses": 7,
+    "dose": "2ª dose",
+    "doencas_previne": "Gripe e suas complicações",
+    "doses": "2 doses no 1º ano, depois 1 dose por ano",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": "Só é necessária se a criança nunca tomou a vacina da gripe antes."
+  },
+  {
+    "id": "covid-2",
+    "nome_vacina": "Covid-19",
+    "idade_meses": 7,
+    "dose": "2ª dose",
+    "doencas_previne": "Formas graves e complicações da Covid-19",
+    "doses": "3 doses (6, 7 e 9 meses)",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": ""
+  },
+  {
+    "id": "febre-amarela-1",
+    "nome_vacina": "Febre amarela",
+    "idade_meses": 9,
+    "dose": "1ª dose",
+    "doencas_previne": "Febre amarela",
+    "doses": "1 dose + 1 reforço aos 4 anos",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": ""
+  },
+  {
+    "id": "covid-3",
+    "nome_vacina": "Covid-19",
+    "idade_meses": 9,
+    "dose": "3ª dose",
+    "doencas_previne": "Formas graves e complicações da Covid-19",
+    "doses": "3 doses (6, 7 e 9 meses)",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": ""
+  },
+  {
+    "id": "triplice-viral",
+    "nome_vacina": "Tríplice viral (SCR)",
+    "idade_meses": 12,
+    "dose": "1ª dose",
+    "doencas_previne": "Sarampo, caxumba e rubéola",
+    "doses": "2 doses (12 meses e tetraviral aos 15 meses)",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": ""
+  },
+  {
+    "id": "pneumo-reforco",
+    "nome_vacina": "Pneumocócica conjugada",
+    "idade_meses": 12,
+    "dose": "Reforço",
+    "doencas_previne": "Pneumonia, otite, meningite e outras doenças causadas pelo pneumococo",
+    "doses": "2 doses + 1 reforço",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": ""
+  },
+  {
+    "id": "acwy",
+    "nome_vacina": "Meningocócica ACWY (conjugada)",
+    "idade_meses": 12,
+    "dose": "Reforço",
+    "doencas_previne": "Meningite e infecções graves causadas pelos meningococos A, C, W e Y",
+    "doses": "1 reforço",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": "Desde julho de 2025 substitui o reforço da Meningocócica C. Pode ser aplicada até 4 anos, 11 meses e 29 dias."
+  },
+  {
+    "id": "dtp-1",
+    "nome_vacina": "DTP (Tríplice bacteriana)",
+    "idade_meses": 15,
+    "dose": "1º reforço",
+    "doencas_previne": "Difteria, tétano e coqueluche",
+    "doses": "2 reforços (15 meses e 4 anos)",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": ""
+  },
+  {
+    "id": "vip-reforco-1",
+    "nome_vacina": "VIP (Poliomielite inativada)",
+    "idade_meses": 15,
+    "dose": "1º reforço",
+    "doencas_previne": "Poliomielite (paralisia infantil)",
+    "doses": "3 doses + 2 reforços",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": ""
+  },
+  {
+    "id": "hepatite-a",
+    "nome_vacina": "Hepatite A",
+    "idade_meses": 15,
+    "dose": "Dose única",
+    "doencas_previne": "Hepatite A",
+    "doses": "1 dose",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": "Pode ser aplicada até 4 anos, 11 meses e 29 dias."
+  },
+  {
+    "id": "tetraviral",
+    "nome_vacina": "Tetraviral (SCRV)",
+    "idade_meses": 15,
+    "dose": "Dose única",
+    "doencas_previne": "Sarampo, caxumba, rubéola e varicela (catapora)",
+    "doses": "1 dose",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": "Funciona como a 2ª dose da tríplice viral e a 1ª dose da varicela."
+  },
+  {
+    "id": "dtp-2",
+    "nome_vacina": "DTP (Tríplice bacteriana)",
+    "idade_meses": 48,
+    "dose": "2º reforço",
+    "doencas_previne": "Difteria, tétano e coqueluche",
+    "doses": "2 reforços (15 meses e 4 anos)",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": "Pode ser aplicada até 6 anos, 11 meses e 29 dias."
+  },
+  {
+    "id": "vip-reforco-2",
+    "nome_vacina": "VIP (Poliomielite inativada)",
+    "idade_meses": 48,
+    "dose": "2º reforço",
+    "doencas_previne": "Poliomielite (paralisia infantil)",
+    "doses": "3 doses + 2 reforços",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": "Reforço incluído no calendário a partir de agosto de 2026."
+  },
+  {
+    "id": "varicela",
+    "nome_vacina": "Varicela",
+    "idade_meses": 48,
+    "dose": "2ª dose",
+    "doencas_previne": "Varicela (catapora)",
+    "doses": "2 doses (tetraviral aos 15 meses e 4 anos)",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": ""
+  },
+  {
+    "id": "febre-amarela-2",
+    "nome_vacina": "Febre amarela",
+    "idade_meses": 48,
+    "dose": "Reforço",
+    "doencas_previne": "Febre amarela",
+    "doses": "1 dose + 1 reforço aos 4 anos",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": ""
+  },
+  {
+    "id": "hpv",
+    "nome_vacina": "HPV quadrivalente",
+    "idade_meses": 108,
+    "dose": "Dose única",
+    "doencas_previne": "Infecções pelo HPV (tipos 6, 11, 16 e 18), que podem causar verrugas genitais e câncer",
+    "doses": "1 dose",
+    "onde_tomar": "UBS (Unidade Básica de Saúde) ou posto de saúde",
+    "observacoes": "Indicada para meninas e meninos de 9 a 14 anos."
+  }
+]
